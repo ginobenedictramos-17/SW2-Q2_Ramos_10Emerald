@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+<script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+</head>
+<body>
+    <h1>Student Grades</h1>
+
+    <div id="inputting">
+        <input type="text" id="firstName">
+        <label>First Name</label> 
+        <br>
+        <input type="text" id="lastName">
+        <label>Last Name</label>
+
+        <ul>
+            <li><input type="number" id="sub1"><label>English</label></li>
+            <li><input type="number" id="sub2"><label>Math</label>
+            <li><input type="number" id="sub3"><label>Science</label>    
+            <li><input type="number" id="sub4"><label>Filipino</label></li>    
+            <li><input type="number" id="sub5"><label>Philosophy</label></li>
+            <li><input type="number" id="sub6"><label>ICT</label></li>
+        </ul>
+        <button type="button" py-click="grade_calculate">Calculate</button>
+    </div>
+    <div id="output"></div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
